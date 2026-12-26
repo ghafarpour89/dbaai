@@ -1,0 +1,16 @@
+﻿fund_id,fund_name,platform,is_ibshop,fund_type,trading_type,risk_level,annual_yield_pct,effective_yield_pct,aum_hemmat,redemption_days,instant_redemption,issuance_fee_pct,early_redemption_fee_pct,management_fee_pct,min_invest_irr,collateral_credit,reinvest_from_profit,has_liquidity_guarantor,source_type,access_level
+SYN-IB-01,گنجینه زرین شهر,آی‌بی‌شاپ,True,درآمد ثابت,صدور و ابطالی,کم,31.2,36.08,68.5,1,True,0.0,0.0,1.1,1000000,True,True,True,SYNTHETIC,product_team
+SYN-IB-02,اندوخته توسعه صادرات آرمانی,آی‌بی‌شاپ,True,درآمد ثابت,صدور و ابطالی,کم,30.8,35.54,34.2,1,False,0.0,0.25,1.0,1000000,True,True,True,SYNTHETIC,product_team
+SYN-IB-03,گوهر نفیس تمدن,آی‌بی‌شاپ,True,مختلط,صدور و ابطالی,میانه,37.4,37.4,14.8,2,False,0.0,0.5,1.5,1000000,False,False,False,SYNTHETIC,product_team
+SYN-IB-04,ثروت آفرین تمدن,آی‌بی‌شاپ,True,سهامی,صدور و ابطالی,زیاد,44.6,44.6,11.5,2,False,0.0,1.0,2.0,1000000,False,False,False,SYNTHETIC,product_team
+SYN-IB-05,طلای تابش (تابان تمدن),آی‌بی‌شاپ,True,طلا,ETF,زیاد,52.8,52.8,21.0,2,False,0.12,0.0,0.9,500000,False,False,False,SYNTHETIC,product_team
+SYN-COMP-01,ثابت پایدار الف,رقیب فرضی الف,False,درآمد ثابت,صدور و ابطالی,کم,32.4,37.68,54.0,1,True,0.0,0.0,1.2,1000000,True,True,True,SYNTHETIC,product_team
+SYN-COMP-02,درآمد ثابت سپهر ب,رقیب فرضی ب,False,درآمد ثابت,ETF,کم,31.8,36.88,48.5,1,False,0.05,0.0,0.85,500000,False,False,False,SYNTHETIC,product_team
+SYN-COMP-03,اندوخته نوین الف,رقیب فرضی الف,False,درآمد ثابت,صدور و ابطالی,کم,31.5,36.48,29.0,1,True,0.0,0.2,1.05,1000000,True,True,True,SYNTHETIC,product_team
+SYN-COMP-04,ثابت ایمن ج,رقیب فرضی ج,False,درآمد ثابت,صدور و ابطالی,کم,30.2,34.75,22.4,2,False,0.0,0.5,1.3,5000000,True,False,True,SYNTHETIC,product_team
+SYN-COMP-05,ثابت فراز د,رقیب فرضی د,False,درآمد ثابت,ETF,کم,31.0,35.81,31.6,1,False,0.05,0.0,0.9,500000,False,False,False,SYNTHETIC,product_team
+SYN-COMP-06,ثابت تدبیر ب,رقیب فرضی ب,False,درآمد ثابت,صدور و ابطالی,کم,29.9,34.36,18.0,2,False,0.0,0.4,1.25,2000000,False,True,True,SYNTHETIC,product_team
+SYN-COMP-07,متوازن رشد ج,رقیب فرضی ج,False,مختلط,صدور و ابطالی,میانه,36.1,36.1,12.2,3,False,0.0,0.75,1.7,2000000,False,False,False,SYNTHETIC,product_team
+SYN-COMP-08,سهامی پیشتاز الف,رقیب فرضی الف,False,سهامی,ETF,زیاد,46.2,46.2,19.5,2,False,0.37,0.0,2.2,500000,False,False,False,SYNTHETIC,product_team
+SYN-COMP-09,سهامی آرمان د,رقیب فرضی د,False,سهامی,صدور و ابطالی,زیاد,41.8,41.8,9.4,3,False,0.0,1.5,2.4,1000000,False,False,False,SYNTHETIC,product_team
+SYN-COMP-10,طلای زرین ب,رقیب فرضی ب,False,طلا,ETF,زیاد,51.4,51.4,26.8,2,False,0.12,0.0,0.95,500000,False,False,False,SYNTHETIC,product_team

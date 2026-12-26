@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Secrets & Local State
+.env
+.env.local
+*.sqlite3
+*.db
+*.log
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+~$*.docx
+*.tmp
+
+# Private / Copyrighted Course References (kept locally in Dropbox, excluded from public GitHub)
+docs/00_references/*.pdf
+docs/00_references/*.docx
+
+# TypeScript incremental build cache
+*.tsbuildinfo

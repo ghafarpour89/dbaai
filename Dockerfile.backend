@@ -1,0 +1,20 @@
+ARG BASE_PYTHON=python:3.11-slim
+FROM ${BASE_PYTHON}
+
+ARG PIP_INDEX_URL=https://pypi.org/simple
+
+WORKDIR /app
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+COPY requirements.txt /app/requirements.txt
+RUN pip install --no-cache-dir -i ${PIP_INDEX_URL} -r /app/requirements.txt
+
+COPY src/ /app/src/
+COPY data/processed/ /app/data/processed/
+COPY docs/03_evaluation/ /app/docs/03_evaluation/
+
+RUN mkdir -p /app/data/runtime
+
+EXPOSE 8100
+CMD ["uvicorn", "src.backend.main:app", "--host", "0.0.0.0", "--port", "8100"]

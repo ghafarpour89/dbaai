@@ -1,0 +1,13 @@
+.venv/
+.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+src/frontend/node_modules/
+src/frontend/dist/
+data/runtime/*.sqlite3
+data/runtime/*.db
+docs/00_references/
+*.docx
+*.pdf
+.env
