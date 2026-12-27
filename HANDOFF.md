@@ -4,17 +4,18 @@
 - **نام پروژه:** `DBA` — دستیار مستند و تحلیلی پایش صندوق‌ها و تحلیل رقبا (مطالعه موردی: شرکت آی‌بی‌شاپ)
 - **مالک و تگ محیط (`Owner · Tag`):** `Personal (Alireza) · Academic (UT DBA) · Local`
 - **حالت استقرار (`Deployment Mode`):** `Local-Only` *(پورت بک‌اند `localhost:8100` | فرانت‌اند `localhost:5178` — مطلقاً بدون اتصال به سرور شرکتی (محرمانه / غیرمجاز))*
-- **تاریخ و ساعت ثبت:** ۶ دی ۱۴۰۵ — ساعت ۱۶:۴۵ (`2026-12-27 16:45 +03:30`)
-- **سیستم فعلی:** `iBshop` (`TIBSITE02CLIENT` — همگام با لپ‌تاپ `ALIREZA-PC` از طریق Dropbox)
-- **وضعیت کلی:** **۱۰۰٪ تکمیل (تمام ۴ مایلستون / اسپرینت‌های ۱ تا ۳ + بازطراحی رسمی پروپوزال نسخه `v2`)**
+- **تاریخ و ساعت ثبت:** ۶ دی ۱۴۰۵ — ساعت ۱۶:۵۵ (`2026-12-27 16:55 +03:30`)
+- **سیستم فعلی:** `iBshop` (`TIBSITE02CLIENT` — همگام با لپ‌تاپ `ALIREZA-PC` از طریق Dropbox و GitHub)
+- **وضعیت کلی:** **تمام ۴ مایلستون تکمیل‌شده + پروپوزال `v2` آماده ارسال + مخزن عمومی GitHub متصل و پوش‌شده + محیط لوکال `TIBSITE02CLIENT` آماده**
 
 ---
 
-## ۱. کارهای انجام‌شده در این نشست (اسپرینت‌های ۱ تا ۳ + ارتقای پروپوزال `v2`)
-- ✅ **مایلستون ۱ (فاز ۰–۲ — پروپوزال رسمی `v2`):** قفل دامنه بر مسیر الف+ (مطابق بازخورد دکتر موسویان)، مرور ۱۳ مقاله علمی راستی‌آزمایی‌شده، بازطراحی نمودارهای فارسی `fig1`/`fig2` با فونت `DanaFaNum`، بازنگری محتوایی (۶ بهبود مستند) و بازطراحی کامل بصری پروپوزال رسمی در سطح دکترا دانشگاه تهران (`Proposal_Alireza_Ghaffarpour_DSR_v2.docx/.pdf` — **۱۵ صفحه A4**، ۱۳ جدول Booktabs، جلد اختصاصی، هدر/پاورقی رسمی، مراجع APA چپ‌چین، ۰ خطا) در کنار حفظ نسخه پایه `v1` و متن ایمیل ارسال به استاد راهنما.
-- ✅ **مایلستون ۲ (فاز ۳ — داده و بنچمارک قفل‌شده):** تدوین راهنمای مصاحبه، نیازمندی‌های `R01–R08`، فرهنگ داده، سیاست ضدنشت، ساخت خط لوله نرمال‌ساز و قطعه‌بندی جدول‌محور فارسی (`۱۹ سند`: ۱۰ `PUBLIC_REAL` + ۹ `SYNTHETIC`، `۳۸ قطعه`، ۴/۴ جدول سالم، جدول بنچمارک ۱۵ صندوق × ۲۱ ستون) و قفل‌سازی `dev_set.json` (۲۰ سؤال) و `locked_test_set.json` (۶۰ سؤال با هش `SHA-256`).
-- ✅ **مایلستون ۳ (فاز ۴–۵ — MVP و ارزیابی مستقل):** پیاده‌سازی بک‌اند FastAPI (`8100`) با Hybrid RAG، موتور محاسباتی قطعی Pandas (بدون `exec`/`eval`)، `Pre-Retrieval RBAC`، گاردریل، `Multi-Provider LLM Router` و SQLite Audit Log؛ پیاده‌سازی فرانت‌اند فارسی RTL (`5178`) با ۴ تب (از جمله ارزیابی کاربری ۵ دقیقه‌ای `T06`)؛ اجرای ارزیابی تکوینی (`v0.9-dev → v1.0-frozen`)، ارزیابی قفل‌شده ۶۰ سؤالی در برابر `B1` و ۴ آزمون Ablation، تحلیل خطا و نمودارهای ۳۰۰ DPI (`fig3`/`fig4`).
-- ✅ **مایلستون ۴ (فاز ۶–۷ — بازتولید، پایان‌نامه ۶ فصلی و دفاع):** ساخت `Dockerfile.backend`، `src/frontend/Dockerfile`، `docker-compose.yml`، `requirements.txt` و `README.md`؛ ثبت اسکرین‌شات زنده MVP (`fig5`)؛ ساخت و ممیزی پایان‌نامه ۶ فصلی رسمی (`۳۶ صفحه`، ۱۷/۱۷ جدول، ۵/۵ شکل، ۸,۹۹۳ واژه، ۰ خطا)؛ ساخت اسلاید ۱۸گانه دفاع (`.html`/`.pdf`)، راهنمای ۲۵ سؤال دفاع و چک‌لیست تحویل.
+## ۱. کارهای انجام‌شده در این نشست (۶ دی ۱۴۰۵)
+- ✅ **بازطراحی رسمی و ویرایش محتوایی پروپوزال (`v2`):** بازنگری ۶ مورد محتوایی (هم‌ترازی جدول ۶ با ۳۸ قطعه و ۲۱ ستون، افزودن آزمون چهارم Ablation، تصریح امنیت بدون `exec/eval`، نام‌های فرضی بی‌نام‌سازی‌شده رقبا، `Python 3.11+` و حذف عبارات آسیب‌پذیر BiDi)، بازطراحی نمودارهای `fig1`/`fig2` با فونت `DanaFaNum` و تولید `Proposal_Alireza_Ghaffarpour_DSR_v2.docx/.pdf` (**۱۵ صفحه A4**، جلد اختصاصی، ۱۳ جدول Booktabs، مراجع APA چپ‌چین، ممیزی خودکار و بررسی چشمی ۰ خطا؛ `v1` دست‌نخورده حفظ شد).
+- ✅ **پاک‌سازی امنیتی و انتشار عمومی روی GitHub (`origin`):** حذف IP سرور شرکتی از اسناد و اسکریپت‌های ممیزی، خارج‌سازی ۷ فایل مرجع دارای حق نشر/کش از Git عمومی در `.gitignore` (حفظ کامل روی Dropbox)، بررسی `0` نشت حساس و پوش کامیت تمیز `f6bc2dc` روی `https://github.com/ghafarpour89/dbaai.git`.
+- ✅ **آماده‌سازی کامل محیط لوکال `TIBSITE02CLIENT`:** ساخت `.venv`، نصب `requirements.txt`، نصب پکیج‌های فرانت‌اند (`npm.cmd install`) و بیلد تولید (`tsc -b && vite build` در `4.92s`) با اعمال `com.dropbox.ignored = 1` پیش و پس از نصب.
+- ✅ **پاک‌سازی دیتابیس `T06`:** حذف ۶ ردیف تستی `TEST-P99` از `user_eval_sessions` در `data/runtime/dba_audit.sqlite3` (`0` نشست تستی باقی‌مانده).
+- ✅ **پایه مایلستون‌های ۱ تا ۴ (از نشست قبلی):** `MVP v1.0-frozen`، مخزن پاکسازی‌شده `۱۹ سند / ۳۸ قطعه / ۱۵ صندوق`، `locked_test_set` ۶۰ سؤالی (`SHA-256`)، پایان‌نامه ۶ فصلی `v1` (`۳۶ صفحه`)، اسلاید ۱۸گانه و راهنمای ۲۵ سؤال دفاع.
 
 ---
 
@@ -28,13 +29,15 @@
 ---
 
 ## ۳. موانع و موارد باز (Open Items)
-1. **مخزن ریموت GitHub (`origin`):** متصل به مخزن عمومی `https://github.com/ghafarpour89/dbaai.git` (فایل‌های مرجع دارای حق نشر در `docs/00_references/` فقط روی Dropbox نگهداری و از Git عمومی مستثنا شده‌اند).
-2. **ارزیابی کاربری میدانی (`T06`):** زیرساخت ۵ دقیقه‌ای در تب چهارم UI آماده است، اما ثبت داده ۳ تا ۵ ارزیاب واقعی پیش از دفاع باقی مانده است.
-3. **مقایسه API زنده (`--with-llm` — اختیاری):** کلید API در `.env` قرار داده نشده است؛ پس از افزودن کلید رایگان Gemini یا رپر ایرانی، با یک دستور قابل اجراست.
+1. **ارسال پروپوزال `v2` به دکتر موسویان:** فایل [Proposal_Alireza_Ghaffarpour_DSR_v2.pdf](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/01_proposal/Proposal_Alireza_Ghaffarpour_DSR_v2.pdf) و متن [email_to_dr_mousavian.md](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/01_proposal/email_to_dr_mousavian.md) نهایی و آماده ارسال هستند.
+2. **بازطراحی کامل رابط کاربری (`src/frontend/`):** بازطراحی UI در سطح محصول واقعی فین‌تک (الهام‌گیری از رفرنس‌های ارسالی با مرورگر و حذف حس کلیشه‌ای AI) و جایگزینی اسکرین‌شات جدید `fig5`.
+3. **ارزیابی کاربری میدانی (`T06`):** زیرساخت آماده و دیتابیس تمیز (`0` ردیف تستی) است؛ جمع‌آوری ۳ تا ۵ نشست ارزیابی واقعی باقی مانده است.
+4. **مقایسه API زنده (`--with-llm`):** با تهیه یک کلید رایگان Gemini یا رپر ایرانی (پس از یادآوری به علیرضا)، دستور `python -m src.eval.run_locked_eval --with-llm` اجرا و نتایج به فصل ۵ اضافه می‌شود.
+5. **نهایی‌سازی پایان‌نامه `v2` و بوت‌کمپ ۱روزه دفاع:** بازطراحی بصری پایان‌نامه با درج نتایج `T06`، `--with-llm` و `fig5` جدید، به‌روزرسانی فهرست مطالب Word و تمرین کامل ۱روزه ارائه و پرسش‌وپاسخ دفاع.
 
 ---
 
-## ۴. ۳ تسک اولویت‌دار بعدی (برای نشست یا سیستم بعدی)
-1. **ارسال پروپوزال `v2` و اتصال ریموت GitHub:** ارسال [Proposal_Alireza_Ghaffarpour_DSR_v2.docx](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/01_proposal/Proposal_Alireza_Ghaffarpour_DSR_v2.docx) و [Proposal_Alireza_Ghaffarpour_DSR_v2.pdf](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/01_proposal/Proposal_Alireza_Ghaffarpour_DSR_v2.pdf) با متن [email_to_dr_mousavian.md](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/01_proposal/email_to_dr_mousavian.md) به دکتر موسویان، و اتصال مخزن گیت‌هاب شخصی با `git remote add origin <URL>` و `git push -u origin master`.
-2. **اجرای ارزیابی کاربری ۵ دقیقه‌ای (`T06`) و به‌روزرسانی فهرست مطالب Word:** پاک‌سازی ۵ ردیف تستی `TEST-P99` از SQLite، اجرای سامانه لوکال (`8100`/`5178`) برای جمع‌آوری ۳ تا ۵ نشست ارزیابی واقعی در تب چهارم، و زدن `References → Update Table` در فایل [Thesis_Alireza_Ghaffarpour_DSR_v1.docx](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/04_thesis_defense/Thesis_Alireza_Ghaffarpour_DSR_v1.docx).
-3. **تمرین جلسه دفاع و (اختیاری) اجرای `--with-llm`:** مرور اسلایدهای [Defense_Alireza_Ghaffarpour_DSR_v1.pdf](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/04_thesis_defense/Defense_Alireza_Ghaffarpour_DSR_v1.pdf)، دموی زنده ۹۰ ثانیه‌ای و راهنمای ۲۵ سؤال [defense_qa_playbook.md](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/04_thesis_defense/defense_qa_playbook.md) (و در صورت تهیه کلید API، اجرای `python -m src.eval.run_locked_eval --with-llm`).
+## ۴. ۳ تسک اولویت‌دار بعدی (برای نشست بعدی در خانه یا روی همین سیستم)
+1. **ارسال پروپوزال `v2` و شروع بازطراحی UI فین‌تک:** ارسال [Proposal_Alireza_Ghaffarpour_DSR_v2.pdf](file:///c:/Users/iBshop/Dropbox/Github/DBA/docs/01_proposal/Proposal_Alireza_Ghaffarpour_DSR_v2.pdf) به دکتر موسویان و انتخاب تم روشن/تاریک + بررسی رفرنس‌های UI (Dribbble / CollectUI / Pinterest / Figma) با Browser برای بازطراحی کامل `src/frontend/`.
+2. **اجرای ارزیابی کاربری ۵ دقیقه‌ای (`T06`) و تست API زنده (`--with-llm`):** اجرای ۳ تا ۵ نشست واقعی در تب چهارم UI (روی `localhost:5178`) و تهیه کلید API اقتصادی/رایگان برای اجرای `run_locked_eval --with-llm`.
+3. **نهایی‌سازی مایلستون ۴ (`Thesis v2` + بوت‌کمپ ۱روزه دفاع):** تزریق نتایج `T06`، `--with-llm` و اسکرین‌شات UI جدید در پایان‌نامه بازطراحی‌شده و اسلایدهای دفاع، و اجرای شبیه‌سازی کامل جلسه دفاع (مرور ۱۸ اسلاید + دموی ۹۰ ثانیه‌ای + پرسش‌وپاسخ چالشی).
